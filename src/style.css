@@ -484,3 +484,11 @@ button:focus { box-shadow: none !important; }
 .proj-sources ul { margin: 0; padding-left: 1rem; font-size: .82rem; color: var(--muted); line-height: 1.5; }
 .proj-sources a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
 .proj-sources a:hover { color: #c4f24e; }
+
+/* Sous-titre des cartes projet : une ligne simple sous le nom. */
+.project-card-view .proj-sub { margin: -0.25rem 0 0.6rem; color: var(--muted); font-size: 0.86rem; }
+
+/* Capture réelle dans le hero, à la place du visuel décoratif. */
+.hero-shot { margin: 0; }
+.hero-shot img { width: 100%; display: block; border: 1px solid var(--line-strong, #2a2a2a); border-radius: 6px; }
+.hero-shot figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.82rem; line-height: 1.5; }

@@ -1,10 +1,8 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import Particle from "../Particle";
 
 import Techstack from "./Techstack";
 import Aboutcard from "./AboutCard";
-import laptopImg from "../../Assets/about.png";
 import Toolstack from "./Toolstack";
 import { useLang } from "../../i18n";
 
@@ -12,11 +10,10 @@ function About() {
   const { t } = useLang();
   return (
     <Container fluid className="about-section">
-      <Particle />
       <Container>
         <Row style={{ justifyContent: "center", padding: "10px" }}>
           <Col
-            md={7}
+            md={8}
             style={{
               justifyContent: "center",
               paddingTop: "30px",
@@ -24,28 +21,19 @@ function About() {
             }}
           >
             <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
-              {t({ fr: "Qui ", en: "Who " })}
-              <strong className="purple">{t({ fr: "suis-je ?", en: "am I?" })}</strong>
+              {t({ fr: "Qui je suis", en: "Who I am" })}
             </h1>
             <Aboutcard />
           </Col>
-          <Col
-            md={5}
-            style={{ paddingTop: "120px", paddingBottom: "50px" }}
-            className="about-img"
-          >
-            <img src={laptopImg} alt="about" className="img-fluid" />
-          </Col>
         </Row>
         <h1 className="project-heading">
-          {t({ fr: "Compétences ", en: "Technical " })}
-          <strong className="purple">{t({ fr: "techniques", en: "skills" })}</strong>
+          {t({ fr: "Ce que j'utilise", en: "What I use" })}
         </h1>
 
         <Techstack />
 
         <h1 className="project-heading">
-          <strong className="purple">{t({ fr: "Outils", en: "Tools" })}</strong>
+          {t({ fr: "Outils", en: "Tools" })}
         </h1>
         <Toolstack />
 

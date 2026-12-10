@@ -1,7 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import myImg from "../../Assets/profile.jpg";
-import Tilt from "react-parallax-tilt";
 import { AiFillGithub } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 import { useLang } from "../../i18n";
@@ -13,9 +12,8 @@ function Home2() {
       <Container>
         <Row>
           <Col md={8} className="home-about-description">
-            <span className="arc-eyebrow">{t({ fr: "// PROFIL", en: "// PROFILE" })}</span>
             <h1 style={{ fontSize: "2.6em" }}>
-              <span className="purple">{t({ fr: "À PROPOS", en: "ABOUT ME" })}</span>
+              {t({ fr: "À propos", en: "About me" })}
             </h1>
             {lang === "fr" ? (
               <p className="home-about-body">
@@ -58,20 +56,17 @@ function Home2() {
             )}
           </Col>
           <Col md={4} className="myAvtar">
-            <Tilt className="arc-avatar" tiltMaxAngleX={12} tiltMaxAngleY={12} perspective={800} gyroscope={false}>
-              <span className="arc-orbit arc-orbit-1" aria-hidden="true" />
-              <span className="arc-orbit arc-orbit-2" aria-hidden="true" />
+            <div className="arc-avatar">
               <div style={{
                 width: "250px",
                 height: "250px",
                 overflow: "hidden",
                 borderRadius: "50%",
                 margin: "0 auto",
-                boxShadow: "0 0 20px var(--color-glow-cyan)",
               }}>
                 <img
                   src={myImg}
-                  alt="avatar"
+                  alt="Louey Barbirou"
                   style={{
                     width: "100%",
                     height: "100%",
@@ -80,12 +75,12 @@ function Home2() {
                   }}
                 />
               </div>
-            </Tilt>
+            </div>
           </Col>
         </Row>
         <Row>
           <Col md={12} className="home-about-social">
-            <h1>{t({ fr: "OÙ ME TROUVER", en: "FIND ME" })}</h1>
+            <h1>{t({ fr: "Me joindre", en: "Get in touch" })}</h1>
             <p>
               {lang === "fr" ? (
                 <>

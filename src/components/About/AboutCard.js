@@ -1,6 +1,5 @@
 import React from "react";
 import Card from "react-bootstrap/Card";
-import { ImPointRight } from "react-icons/im";
 import { useLang } from "../../i18n";
 
 function AboutCard() {
@@ -14,7 +13,7 @@ function AboutCard() {
               <p style={{ textAlign: "justify" }}>
                 Salut, moi c'est <span className="purple">Louey</span>.
                 <br />
-                Je suis étudiant en IA & Data Science à Ynov. Ce qui me plaît, c'est prendre des données brutes et en tirer quelque chose d'utile — une analyse, un modèle, un dashboard.
+                Je suis étudiant en IA & Data Science à Ynov. Ce qui me plaît, c'est prendre des données brutes et en tirer quelque chose d'utile : une analyse, un modèle, un dashboard.
                 <br />
                 Je viens de terminer mon <span className="purple">stage chez trITon</span> (avril – juillet 2026).
                 <br />
@@ -29,16 +28,16 @@ function AboutCard() {
               </p>
               <ul>
                 <li className="about-activity">
-                  <ImPointRight /> Cuisine & Expériences Culinaires
+                  Cuisiner
                 </li>
                 <li className="about-activity">
-                  <ImPointRight /> Lecture d'articles Tech & Recherche IA
+                  Lire des articles de recherche en IA
                 </li>
                 <li className="about-activity">
-                  <ImPointRight /> Sport & Rester Actif
+                  Le sport
                 </li>
                 <li className="about-activity">
-                  <ImPointRight /> Gaming & Jeux de Stratégie
+                  Les jeux de stratégie
                 </li>
               </ul>
             </>
@@ -62,16 +61,16 @@ function AboutCard() {
               </p>
               <ul>
                 <li className="about-activity">
-                  <ImPointRight /> Cooking & trying new recipes
+                  Cooking
                 </li>
                 <li className="about-activity">
-                  <ImPointRight /> Reading tech articles & AI research
+                  Reading AI research papers
                 </li>
                 <li className="about-activity">
-                  <ImPointRight /> Sports & staying active
+                  Sports
                 </li>
                 <li className="about-activity">
-                  <ImPointRight /> Gaming & strategy games
+                  Strategy games
                 </li>
               </ul>
             </>

@@ -16,12 +16,8 @@ function Featured() {
   return (
     <Container fluid className="home-featured">
       <Container>
-        <span className="arc-eyebrow" style={{ textAlign: "center" }}>
-          {t({ fr: "// SÉLECTION", en: "// SELECTION" })}
-        </span>
         <h1 className="project-heading">
-          {t({ fr: "Projets ", en: "Featured " })}
-          <strong className="purple">{t({ fr: "phares", en: "projects" })}</strong>
+          {t({ fr: "Par où commencer", en: "Where to start" })}
         </h1>
         <p className="home-featured-sub">
           {t({
@@ -33,8 +29,8 @@ function Featured() {
         <div className="home-featured-more">
           <Link className="arc-btn arc-btn--primary" to="/project">
             {t({
-              fr: `▶ VOIR LES ${ALL_PROJECTS.length} PROJETS`,
-              en: `▶ SEE ALL ${ALL_PROJECTS.length} PROJECTS`,
+              fr: `Voir les ${ALL_PROJECTS.length} projets`,
+              en: `See all ${ALL_PROJECTS.length} projects`,
             })}
           </Link>
         </div>
