@@ -25,7 +25,7 @@ import puissance4 from "../../Assets/Projects/puissance4.jpg";
 import cryptoTracker from "../../Assets/Projects/crypto_tracker.jpg";
 import redRpg from "../../Assets/Projects/red_rpg.jpg";
 import ymmersionWeb from "../../Assets/Projects/ymmersion_web.jpg";
-import olist from "../../Assets/Projects/olist.svg";
+import olist from "../../Assets/Projects/olist.jpg";
 import swarmPrediction from "../../Assets/Projects/swarm_prediction.png";
 import bacQuiz from "../../Assets/Projects/bac_quiz.png";
 import techYnov from "../../Assets/Projects/tech_ynov.png";
