@@ -40,10 +40,12 @@ function ProjectCards(props) {
   };
 
   return (
-    <Reveal>
+    <Reveal delay={props.delay || 0}>
     <div className="arc-tilt arc-tilt-card">
     <Card className="project-card-view">
-      <Card.Img variant="top" src={props.imgPath} alt="card-img" />
+      <div className="proj-img-wrap">
+        <Card.Img variant="top" src={props.imgPath} alt={props.title} loading="lazy" />
+      </div>
       {gallery.length > 0 && (
         <div className="proj-gallery" aria-label={t({ fr: "Captures", en: "Screenshots" })}>
           {gallery.map((g, i) => (

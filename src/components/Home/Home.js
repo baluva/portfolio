@@ -3,10 +3,24 @@ import { Container, Row, Col } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import Home2 from "./Home2";
 import Featured from "./Featured";
+import Ticker from "./Ticker";
 import profile from "../../Assets/profile.jpg";
 import Stats from "./Stats";
 import Reveal from "../Reveal";
 import { useLang } from "../../i18n";
+
+// Le cadre vert derrière la photo suit légèrement la souris.
+function movePortrait(e) {
+  const r = e.currentTarget.getBoundingClientRect();
+  const x = ((e.clientX - r.left) / r.width - 0.5) * 2;
+  const y = ((e.clientY - r.top) / r.height - 0.5) * 2;
+  e.currentTarget.style.setProperty("--px", x.toFixed(3));
+  e.currentTarget.style.setProperty("--py", y.toFixed(3));
+}
+function resetPortrait(e) {
+  e.currentTarget.style.setProperty("--px", 0);
+  e.currentTarget.style.setProperty("--py", 0);
+}
 
 function Home() {
   const { lang, t } = useLang();
@@ -31,9 +45,12 @@ function Home() {
               </Reveal>
 
               <Reveal delay={90}>
-                <h1 className="arc-name">
-                  <span>Louey</span>
-                  <span className="arc-name-last">Barbirou.</span>
+                <h1 className="arc-name arc-name-anim">
+                  <span className="arc-line"><span>Louey</span></span>
+                  <span className="arc-line arc-name-last">
+                    <span>Barbirou<span className="arc-period">.</span></span>
+                    <i className="arc-caret arc-caret-name" aria-hidden="true" />
+                  </span>
                 </h1>
               </Reveal>
 
@@ -78,7 +95,7 @@ function Home() {
 
             <Col md={5} className="arc-hero-visual" style={{ paddingBottom: 20 }}>
               <Reveal delay={180}>
-                <figure className="hero-portrait">
+                <figure className="hero-portrait" onMouseMove={movePortrait} onMouseLeave={resetPortrait}>
                   <img src={profile} alt="Louey Barbirou" />
                 </figure>
               </Reveal>
@@ -86,6 +103,7 @@ function Home() {
           </Row>
         </Container>
       </Container>
+      <Ticker />
       <Featured />
       <Home2 />
     </section>

@@ -47,6 +47,7 @@ import clipup from "../../Assets/Projects/clipup.jpg";
 import tiktokStudio from "../../Assets/Projects/tiktok_studio.jpg";
 import canetterie from "../../Assets/Projects/canetterie.jpg";
 import pool3d from "../../Assets/Projects/pool_3d.jpg";
+import Reveal from "../Reveal";
 
 // Chaque carte a son titre et sa description en français et en anglais.
 // live: true = site réellement en ligne et utilisable (vérifié à la main).
@@ -616,7 +617,7 @@ const SECTIONS = [
 export const ALL_PROJECTS = SECTIONS.flatMap((section) => section.projects);
 export const LIVE_COUNT = ALL_PROJECTS.filter((p) => p.live).length;
 
-export function renderCard(p, t) {
+export function renderCard(p, t, i = 0) {
   const repo = repoFromLink(p.ghLink);
   return (
     <Col md={4} className="project-card" key={p.title.en}>
@@ -632,6 +633,7 @@ export function renderCard(p, t) {
         sources={p.sources}
         live={p.live}
         repo={repo}
+        delay={(i % 3) * 120}
         activity={activityFor(repo)}
       />
     </Col>
@@ -669,9 +671,11 @@ function Projects() {
   return (
     <Container fluid className="project-section">
       <Container>
-        <h1 className="project-heading">
-          {t({ fr: "Projets", en: "Projects" })}
-        </h1>
+        <Reveal>
+          <h1 className="project-heading arc-underline">
+            {t({ fr: "Projets", en: "Projects" })}
+          </h1>
+        </Reveal>
         <p style={{ color: "white" }}>
           {t({
             fr: "Une sélection de mes projets en IA & Data Science, puis mes projets de développement (Go, Python, jeux).",
@@ -711,7 +715,7 @@ function Projects() {
         {/* Filtre ou tri actif : une seule grille ; sinon, les sections par catégorie. */}
         {show === "live" || order === "recent" ? (
           <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-            {visible.map((p) => renderCard(p, t))}
+            {visible.map((p, i) => renderCard(p, t, i))}
           </Row>
         ) : (
           SECTIONS.map((section, si) => (
@@ -723,7 +727,7 @@ function Projects() {
                 {t(section.title)}
               </h3>
               <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-                {section.projects.map((p) => renderCard(p, t))}
+                {section.projects.map((p, i) => renderCard(p, t, i))}
               </Row>
             </React.Fragment>
           ))
