@@ -45,7 +45,6 @@ import companySql4 from "../../Assets/Projects/company_sql_agents/10-graphique-g
 
 import clipup from "../../Assets/Projects/clipup.jpg";
 import tiktokStudio from "../../Assets/Projects/tiktok_studio.jpg";
-import instaHiggs from "../../Assets/Projects/insta_higgs.jpg";
 import canetterie from "../../Assets/Projects/canetterie.jpg";
 import pool3d from "../../Assets/Projects/pool_3d.jpg";
 
@@ -145,21 +144,6 @@ const SECTIONS = [
         description: {
           fr: "Un studio Python / Streamlit pour piloter plusieurs comptes TikTok : connexion OAuth officielle, publication de vidéos, et un dashboard qui agrège vues, likes, abonnés et taux d'engagement par compte et par période, avec le classement des meilleures vidéos. Il récupère aussi les vidéos publiques (yt-dlp avec impersonation Chrome via curl_cffi pour passer les protections de TikTok). Interface, file d'attente et stockage local.",
           en: "A Python / Streamlit studio to run several TikTok accounts: official OAuth sign-in, video publishing, and a dashboard that aggregates views, likes, followers and engagement rate per account and per period, with a best-videos ranking. It also downloads public videos (yt-dlp with Chrome impersonation via curl_cffi to get past TikTok's protections). UI, job queue and local storage.",
-        },
-      },
-      {
-        imgPath: instaHiggs,
-        title: {
-          fr: "Insta × Higgsfield",
-          en: "Insta × Higgsfield",
-        },
-        sub: {
-          fr: "Générer des images et les poster sur Instagram",
-          en: "Generating images and posting them to Instagram",
-        },
-        description: {
-          fr: "Une appli Python / Streamlit qui génère des images et des Reels avec l'IA de Higgsfield (modèles Soul et Kling), les organise en planche contact, puis les publie sur Instagram via l'API officielle, avec le suivi des stats. Réglages des modèles, paramètres avancés en JSON et gestion de plusieurs comptes.",
-          en: "A Python / Streamlit app that generates images and Reels with Higgsfield's AI (Soul and Kling models), lays them out as a contact sheet, then publishes them to Instagram through the official API, with stats tracking. Model settings, advanced JSON parameters and multi-account management.",
         },
       },
       {
