@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:29:07.820Z",
+  "generatedAt": "2026-12-15T15:51:39.211Z",
   "repos": {
     "baluva/resistome": {
       "pushedAt": "2026-10-08T11:21:31Z",
@@ -212,17 +212,6 @@
           "message": "feat(chapitres): chapitrage automatique par scene + export YouTube",
           "date": "2026-07-20T09:25:22Z",
           "url": "https://github.com/baluva/subtitles/commit/fe38c4b36d03ef75178275c4feaa132a8dde5eb1"
-        }
-      ]
-    },
-    "baluva/heart_attack_Prediction": {
-      "pushedAt": "2026-06-18T08:22:39Z",
-      "commits": [
-        {
-          "sha": "7d20c3e",
-          "message": "Initial commit: Heart Attack Prediction ML Project",
-          "date": "2026-01-29T12:11:51Z",
-          "url": "https://github.com/baluva/heart_attack_Prediction/commit/7d20c3eecb434d13f6bbe6c67c0777b99a527328"
         }
       ]
     },

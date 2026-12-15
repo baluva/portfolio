@@ -3,7 +3,6 @@ import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import { useLang } from "../../i18n";
 import { repoFromLink, activityFor, lastUpdateOf } from "./activity";
-import heartAttack from "../../Assets/Projects/heart_attack.png";
 import messiAnalytics from "../../Assets/Projects/messi_analytics.png";
 import spotifApi from "../../Assets/Projects/spotifapi.png";
 import insightHub from "../../Assets/Projects/insight_hub.png";
@@ -244,22 +243,6 @@ const SECTIONS = [
           en: "What I built during my internship at trITon: an app that takes a video, transcribes it, translates it, generates the subtitles and re-creates the voice (TTS). Python pipeline, with CI on GitHub Actions.",
         },
         ghLink: "https://github.com/baluva/subtitles",
-      },
-      {
-        imgPath: heartAttack,
-        title: {
-          fr: "Risque cardiaque",
-          en: "Heart attack risk",
-        },
-        sub: {
-          fr: "Un modèle de prédiction sur données cliniques",
-          en: "A prediction model on clinical data",
-        },
-        description: {
-          fr: "Un modèle qui estime le risque d'attaque cardiaque à partir de données cliniques et de mode de vie (âge, cholestérol, tension, IMC). J'ai fait toute la chaîne : nettoyage, mise à l'échelle, entraînement, puis évaluation au ROC-AUC.",
-          en: "A model that estimates heart attack risk from clinical and lifestyle data (age, cholesterol, blood pressure, BMI). I handled the whole chain: cleaning, scaling, training, then evaluation with ROC-AUC.",
-        },
-        ghLink: "https://github.com/baluva/heart_attack_Prediction",
       },
       {
         imgPath: insightHub,
