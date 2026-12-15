@@ -20,6 +20,9 @@ function Home2() {
                 Je suis en M1 Mastère <b className="purple">Expert en IA</b> à Ynov Aix. En clair : je code en Python, je manipule des données et je monte des projets complets, du modèle de machine learning jusqu'au dashboard.
                 <br />
                 <br />
+                En 2026 j'ai obtenu mon Bachelor avec le titre <b className="purple">RNCP niveau 6 (Bac+3) Concepteur Développeur d'Applications Numériques</b>.
+                <br />
+                <br />
                 Je viens de terminer mon <b className="purple">stage chez trITon</b> (avril – juillet 2026).
                 <br />
                 <br />
@@ -37,6 +40,9 @@ function Home2() {
             ) : (
               <p className="home-about-body">
                 I'm a first-year Master's student in <b className="purple">Artificial Intelligence</b> at Ynov Aix. In plain terms: I code in Python, I work with data and I build complete projects, from the machine learning model all the way to the dashboard.
+                <br />
+                <br />
+                In 2026 I earned my Bachelor's with the French state-registered <b className="purple">RNCP level 6 title (Bachelor's level), Digital Application Designer &amp; Developer</b>.
                 <br />
                 <br />
                 I just finished my <b className="purple">internship at trITon</b> (April – July 2026).

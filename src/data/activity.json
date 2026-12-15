@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-08T12:54:24.234Z",
+  "generatedAt": "2026-12-15T02:56:37.360Z",
   "repos": {
     "baluva/resistome": {
       "pushedAt": "2026-10-08T11:21:31Z",
@@ -33,6 +33,23 @@
           "message": "Génotype → phénotype : prédire l'antibiogramme depuis le génome",
           "date": "2026-10-08T11:21:12Z",
           "url": "https://github.com/baluva/resistome/commit/b2561ad00db178badf7e52f797baf2d6711ac0b2"
+        }
+      ]
+    },
+    "baluva/company-sql-agents": {
+      "pushedAt": "2026-10-18T11:04:45Z",
+      "commits": [
+        {
+          "sha": "d7b15e3",
+          "message": "README : chemin générique pour Claude Desktop",
+          "date": "2026-10-18T11:04:43Z",
+          "url": "https://github.com/baluva/company-sql-agents/commit/d7b15e37839276fe6a67ab5255ba754563334443"
+        },
+        {
+          "sha": "851b94a",
+          "message": "Agents Claude sur une base SQL Server d'entreprise via un serveur MCP sur mesure",
+          "date": "2026-10-18T11:04:19Z",
+          "url": "https://github.com/baluva/company-sql-agents/commit/851b94a435cffe57cc90cc52632938e0a95f56e8"
         }
       ]
     },

@@ -40,14 +40,14 @@ function Home() {
               <Reveal delay={150}>
                 {lang === "fr" ? (
                   <p className="arc-role">
-                    Étudiant en M1 Mastère Expert en IA à Ynov Aix, tout juste sorti
-                    d'un stage IA chez trITon et disponible tout de suite pour une alternance.
+                    Étudiant en M1 Mastère Expert en IA à Ynov Aix, diplômé Bac+3 (titre RNCP
+                    niveau 6), tout juste sorti d'un stage IA chez trITon et disponible tout de suite pour une alternance.
                     Ce que j'aime, c'est suivre un projet de la donnée brute jusqu'à la mise en production.
                   </p>
                 ) : (
                   <p className="arc-role">
-                    First-year Master's student in AI at Ynov Aix, fresh out of an AI
-                    internship at trITon and available right now for an apprenticeship.
+                    First-year Master's student in AI at Ynov Aix, with a Bachelor's-level degree
+                    (RNCP level 6), fresh out of an AI internship at trITon and available right now for an apprenticeship.
                     I follow a product from the raw data all the way to production.
                   </p>
                 )}
