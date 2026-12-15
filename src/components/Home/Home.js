@@ -3,7 +3,7 @@ import { Container, Row, Col } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import Home2 from "./Home2";
 import Featured from "./Featured";
-import wattcastShot from "../../Assets/Projects/wattcast.jpg";
+import profile from "../../Assets/profile.jpg";
 import Stats from "./Stats";
 import Reveal from "../Reveal";
 import { useLang } from "../../i18n";
@@ -78,14 +78,8 @@ function Home() {
 
             <Col md={5} className="arc-hero-visual" style={{ paddingBottom: 20 }}>
               <Reveal delay={180}>
-                <figure className="hero-shot">
-                  <img src={wattcastShot} alt={t({ fr: "Prévision WattCast comparée à celle de RTE", en: "WattCast forecast compared with RTE's" })} />
-                  <figcaption>
-                    {t({
-                      fr: "WattCast : ma prévision de consommation électrique pour le 16 septembre 2026 (en bleu) face à celle de RTE (en orange).",
-                      en: "WattCast: my electricity demand forecast for 16 September 2026 (blue) next to RTE's (orange).",
-                    })}
-                  </figcaption>
+                <figure className="hero-portrait">
+                  <img src={profile} alt="Louey Barbirou" />
                 </figure>
               </Reveal>
             </Col>

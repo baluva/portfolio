@@ -1,6 +1,5 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/profile.jpg";
 import { AiFillGithub } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 import { useLang } from "../../i18n";
@@ -11,7 +10,7 @@ function Home2() {
     <Container fluid className="home-about-section" id="about">
       <Container>
         <Row>
-          <Col md={8} className="home-about-description">
+          <Col md={10} className="home-about-description">
             <h1 style={{ fontSize: "2.6em" }}>
               {t({ fr: "À propos", en: "About me" })}
             </h1>
@@ -60,28 +59,6 @@ function Home2() {
                 I'm early in my career and I'm looking for a <b className="purple">data / AI apprenticeship</b> to prove what I can do and keep growing, on a <b className="purple">2 weeks at the company / 1 week at school</b> schedule. <b className="purple">Available immediately.</b>
               </p>
             )}
-          </Col>
-          <Col md={4} className="myAvtar">
-            <div className="arc-avatar">
-              <div style={{
-                width: "250px",
-                height: "250px",
-                overflow: "hidden",
-                borderRadius: "50%",
-                margin: "0 auto",
-              }}>
-                <img
-                  src={myImg}
-                  alt="Louey Barbirou"
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    objectFit: "cover",
-                    transform: "scale(1.2)", // Zoom in to hide the original image's border
-                  }}
-                />
-              </div>
-            </div>
           </Col>
         </Row>
         <Row>
