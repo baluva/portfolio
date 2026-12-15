@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.0bf144be.css",
-    "main.js": "/portfolio/static/js/main.076bdba8.js",
+    "main.js": "/portfolio/static/js/main.01d5009f.js",
     "static/js/787.1ed0c42c.chunk.js": "/portfolio/static/js/787.1ed0c42c.chunk.js",
     "static/media/magic_autos.png": "/portfolio/static/media/magic_autos.dd13db7c11055aea58db.png",
     "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.748362a33e5a375d1411.pdf",
@@ -26,8 +26,8 @@
     "static/media/scandiag.jpg": "/portfolio/static/media/scandiag.74b260e5ab0a863e727c.jpg",
     "static/media/02_carte.jpg": "/portfolio/static/media/02_carte.c5d6d092b151d09aa60d.jpg",
     "static/media/souk_bvmt.png": "/portfolio/static/media/souk_bvmt.ba3783f9ad95fb9fca29.png",
+    "static/media/videoinsight.jpg": "/portfolio/static/media/videoinsight.6b187ab4bc5ee4b6929b.jpg",
     "static/media/pool_3d.jpg": "/portfolio/static/media/pool_3d.672686e4f0e56aae0b6e.jpg",
-    "static/media/videoinsight.jpg": "/portfolio/static/media/videoinsight.0c8bbd9e796c2cc6ef71.jpg",
     "static/media/09-execution-claude.jpg": "/portfolio/static/media/09-execution-claude.106d0a7dccf62615e221.jpg",
     "static/media/frost_days.jpg": "/portfolio/static/media/frost_days.bd788f09e73c408dde53.jpg",
     "static/media/tiktok_studio.jpg": "/portfolio/static/media/tiktok_studio.2cc5dca8869d4cffc9fa.jpg",
@@ -53,11 +53,11 @@
     "index.html": "/portfolio/index.html",
     "static/media/olist.svg": "/portfolio/static/media/olist.ede44484245418cf1cbe97bccd85bad7.svg",
     "main.0bf144be.css.map": "/portfolio/static/css/main.0bf144be.css.map",
-    "main.076bdba8.js.map": "/portfolio/static/js/main.076bdba8.js.map",
+    "main.01d5009f.js.map": "/portfolio/static/js/main.01d5009f.js.map",
     "787.1ed0c42c.chunk.js.map": "/portfolio/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0bf144be.css",
-    "static/js/main.076bdba8.js"
+    "static/js/main.01d5009f.js"
   ]
 }
