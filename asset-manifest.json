@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.0bf144be.css",
-    "main.js": "/portfolio/static/js/main.0e36b64c.js",
+    "main.js": "/portfolio/static/js/main.076bdba8.js",
     "static/js/787.1ed0c42c.chunk.js": "/portfolio/static/js/787.1ed0c42c.chunk.js",
     "static/media/magic_autos.png": "/portfolio/static/media/magic_autos.dd13db7c11055aea58db.png",
     "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.748362a33e5a375d1411.pdf",
@@ -27,13 +27,14 @@
     "static/media/02_carte.jpg": "/portfolio/static/media/02_carte.c5d6d092b151d09aa60d.jpg",
     "static/media/souk_bvmt.png": "/portfolio/static/media/souk_bvmt.ba3783f9ad95fb9fca29.png",
     "static/media/pool_3d.jpg": "/portfolio/static/media/pool_3d.672686e4f0e56aae0b6e.jpg",
-    "static/media/frost_days.png": "/portfolio/static/media/frost_days.c1e526bdda1453b89e9e.png",
+    "static/media/videoinsight.jpg": "/portfolio/static/media/videoinsight.0c8bbd9e796c2cc6ef71.jpg",
     "static/media/09-execution-claude.jpg": "/portfolio/static/media/09-execution-claude.106d0a7dccf62615e221.jpg",
+    "static/media/frost_days.jpg": "/portfolio/static/media/frost_days.bd788f09e73c408dde53.jpg",
+    "static/media/tiktok_studio.jpg": "/portfolio/static/media/tiktok_studio.2cc5dca8869d4cffc9fa.jpg",
     "static/media/canetterie.jpg": "/portfolio/static/media/canetterie.afc9d0b4c2aec537523f.jpg",
     "static/media/wattcast.jpg": "/portfolio/static/media/wattcast.1d4d0f9352cd00852931.jpg",
     "static/media/insight_hub.png": "/portfolio/static/media/insight_hub.b1e1673b115043b5b0a7.png",
     "static/media/maps_prospector.jpg": "/portfolio/static/media/maps_prospector.d84c34e78141e0468b74.jpg",
-    "static/media/tiktok_studio.jpg": "/portfolio/static/media/tiktok_studio.bc1d46c1b828a29fb83d.jpg",
     "static/media/sawtna.png": "/portfolio/static/media/sawtna.2d1cc84c9133c59cb2a3.png",
     "static/media/bac_quiz.png": "/portfolio/static/media/bac_quiz.be1455070dd9d38f431a.png",
     "static/media/ymmersion_web.jpg": "/portfolio/static/media/ymmersion_web.08e327dfbfe0144cdf46.jpg",
@@ -43,7 +44,6 @@
     "static/media/01-architecture.jpg": "/portfolio/static/media/01-architecture.cd85067a040894286e43.jpg",
     "static/media/obesity_eda.jpg": "/portfolio/static/media/obesity_eda.7147adfd018e9bbea69c.jpg",
     "static/media/puissance4.jpg": "/portfolio/static/media/puissance4.0f9ed5a19188cca6fb61.jpg",
-    "static/media/videoinsight.jpg": "/portfolio/static/media/videoinsight.bf7bd82def8c5090ea1b.jpg",
     "static/media/heart_attack.png": "/portfolio/static/media/heart_attack.132a80430bcc4a047cb8.png",
     "static/media/10-graphique-genere.jpg": "/portfolio/static/media/10-graphique-genere.a04f1ba6832be941abe2.jpg",
     "static/media/red_rpg.jpg": "/portfolio/static/media/red_rpg.69654763a74368fae2e1.jpg",
@@ -53,11 +53,11 @@
     "index.html": "/portfolio/index.html",
     "static/media/olist.svg": "/portfolio/static/media/olist.ede44484245418cf1cbe97bccd85bad7.svg",
     "main.0bf144be.css.map": "/portfolio/static/css/main.0bf144be.css.map",
-    "main.0e36b64c.js.map": "/portfolio/static/js/main.0e36b64c.js.map",
+    "main.076bdba8.js.map": "/portfolio/static/js/main.076bdba8.js.map",
     "787.1ed0c42c.chunk.js.map": "/portfolio/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0bf144be.css",
-    "static/js/main.0e36b64c.js"
+    "static/js/main.076bdba8.js"
   ]
 }
