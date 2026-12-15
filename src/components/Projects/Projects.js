@@ -31,7 +31,7 @@ import bacQuiz from "../../Assets/Projects/bac_quiz.png";
 import techYnov from "../../Assets/Projects/tech_ynov.png";
 import scandiag from "../../Assets/Projects/scandiag.jpg";
 import codeRouteTn from "../../Assets/Projects/code_route_tn.png";
-import frostDays from "../../Assets/Projects/frost_days.png";
+import frostDays from "../../Assets/Projects/frost_days.jpg";
 import ytechDocbase from "../../Assets/Projects/ytech_docbase.jpg";
 import magicAutos from "../../Assets/Projects/magic_autos.png";
 import soukBvmt from "../../Assets/Projects/souk_bvmt.png";
