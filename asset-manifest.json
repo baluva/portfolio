@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.0bf144be.css",
-    "main.js": "/portfolio/static/js/main.a3cc7ac8.js",
+    "main.css": "/portfolio/static/css/main.4644d62a.css",
+    "main.js": "/portfolio/static/js/main.634e3233.js",
     "static/js/787.1ed0c42c.chunk.js": "/portfolio/static/js/787.1ed0c42c.chunk.js",
     "static/media/magic_autos.png": "/portfolio/static/media/magic_autos.dd13db7c11055aea58db.png",
     "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.748362a33e5a375d1411.pdf",
@@ -29,11 +29,11 @@
     "static/media/pool_3d.jpg": "/portfolio/static/media/pool_3d.672686e4f0e56aae0b6e.jpg",
     "static/media/09-execution-claude.jpg": "/portfolio/static/media/09-execution-claude.106d0a7dccf62615e221.jpg",
     "static/media/frost_days.jpg": "/portfolio/static/media/frost_days.bd788f09e73c408dde53.jpg",
+    "static/media/wattcast.jpg": "/portfolio/static/media/wattcast.8991f9e4d9970af49dc5.jpg",
     "static/media/ytech_docbase.jpg": "/portfolio/static/media/ytech_docbase.34c506c86784bfdd1f43.jpg",
     "static/media/tiktok_studio.jpg": "/portfolio/static/media/tiktok_studio.2cc5dca8869d4cffc9fa.jpg",
     "static/media/canetterie.jpg": "/portfolio/static/media/canetterie.afc9d0b4c2aec537523f.jpg",
     "static/media/olist.jpg": "/portfolio/static/media/olist.f72b1f62af11e6d8a9aa.jpg",
-    "static/media/wattcast.jpg": "/portfolio/static/media/wattcast.1d4d0f9352cd00852931.jpg",
     "static/media/insight_hub.png": "/portfolio/static/media/insight_hub.b1e1673b115043b5b0a7.png",
     "static/media/maps_prospector.jpg": "/portfolio/static/media/maps_prospector.d84c34e78141e0468b74.jpg",
     "static/media/sawtna.png": "/portfolio/static/media/sawtna.2d1cc84c9133c59cb2a3.png",
@@ -51,12 +51,12 @@
     "static/media/crypto_tracker.jpg": "/portfolio/static/media/crypto_tracker.c6b6f1bff2b02f06b1b5.jpg",
     "static/media/pre.svg": "/portfolio/static/media/pre.4410c5baaa673cc131da.svg",
     "index.html": "/portfolio/index.html",
-    "main.0bf144be.css.map": "/portfolio/static/css/main.0bf144be.css.map",
-    "main.a3cc7ac8.js.map": "/portfolio/static/js/main.a3cc7ac8.js.map",
+    "main.4644d62a.css.map": "/portfolio/static/css/main.4644d62a.css.map",
+    "main.634e3233.js.map": "/portfolio/static/js/main.634e3233.js.map",
     "787.1ed0c42c.chunk.js.map": "/portfolio/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.0bf144be.css",
-    "static/js/main.a3cc7ac8.js"
+    "static/css/main.4644d62a.css",
+    "static/js/main.634e3233.js"
   ]
 }
