@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-29T09:10:03.349Z",
+  "generatedAt": "2026-12-29T09:22:28.558Z",
   "repos": {
-    "baluva/smartstock": {
-      "pushedAt": "2026-12-29T09:08:01Z",
+    "baluva/romaine": {
+      "pushedAt": "2026-12-29T09:21:44Z",
       "commits": [
+        {
+          "sha": "e41c75a",
+          "message": "Le projet s'appelle Romaine : un fléau par produit, gradué en jours, remplace la grille de bacs",
+          "date": "2026-12-29T09:21:39Z",
+          "url": "https://github.com/baluva/romaine/commit/e41c75afc8c1db0e7609f605ee634604e46bab14"
+        },
         {
           "sha": "a0487fb",
           "message": "README, captures et tests automatiques",
           "date": "2026-12-29T09:07:51Z",
-          "url": "https://github.com/baluva/smartstock/commit/a0487fbb7ff0da72c6293cc2d571dec6bcf874da"
+          "url": "https://github.com/baluva/romaine/commit/a0487fbb7ff0da72c6293cc2d571dec6bcf874da"
         },
         {
           "sha": "6f021e7",
           "message": "Application web : l'étagère vue par les balances, bons de commande, scans et alertes",
           "date": "2026-12-29T09:07:51Z",
-          "url": "https://github.com/baluva/smartstock/commit/6f021e79a580b4be291cf658b4e65407125a8689"
+          "url": "https://github.com/baluva/romaine/commit/6f021e79a580b4be291cf658b4e65407125a8689"
         },
         {
           "sha": "52ee6dc",
           "message": "Firmware ESP32 : balance, sonde de température et lecteur RFID",
           "date": "2026-12-29T09:07:51Z",
-          "url": "https://github.com/baluva/smartstock/commit/52ee6dc0dfba9edeeca3232f96e0be47aea63186"
+          "url": "https://github.com/baluva/romaine/commit/52ee6dc0dfba9edeeca3232f96e0be47aea63186"
         },
         {
           "sha": "62a10b2",
           "message": "Cuisine virtuelle : rejouer des semaines de capteurs avec bacs soulevés, portes ouvertes et livraisons incomplètes",
           "date": "2026-12-29T09:07:50Z",
-          "url": "https://github.com/baluva/smartstock/commit/62a10b2f1508cce82d9b42447bdc8be8d00bed21"
-        },
-        {
-          "sha": "35e4366",
-          "message": "Transformer des poids bruités en mouvements de stock : ingestion MQTT, lots, alertes et API",
-          "date": "2026-12-29T09:07:50Z",
-          "url": "https://github.com/baluva/smartstock/commit/35e436695d299c357ac9a5eaf23f7c7bbd4e4316"
+          "url": "https://github.com/baluva/romaine/commit/62a10b2f1508cce82d9b42447bdc8be8d00bed21"
         }
       ]
     },

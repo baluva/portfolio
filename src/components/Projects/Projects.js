@@ -1,8 +1,7 @@
 import React, { useState } from "react";
-import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import { useLang } from "../../i18n";
-import { repoFromLink, activityFor, lastUpdateOf } from "./activity";
+import { repoFromLink, lastUpdateOf } from "./activity";
 import messiAnalytics from "../../Assets/Projects/messi_analytics.png";
 import spotifApi from "../../Assets/Projects/spotifapi.png";
 import insightHub from "../../Assets/Projects/insight_hub.png";
@@ -11,12 +10,13 @@ import dbugHunter from "../../Assets/Projects/dbug_hunter.png";
 import promptBooster from "../../Assets/Projects/prompt_booster.png";
 import supplyPulse from "../../Assets/Projects/supplypulse.png";
 import wattcast from "../../Assets/Projects/wattcast.jpg";
+import wattcastCold from "../../Assets/Projects/wattcast/02_vague_de_froid.jpg";
 import parcit from "../../Assets/Projects/parcit.jpg";
-import smartstock1 from "../../Assets/Projects/smartstock/01_cuisine.jpg";
-import smartstock2 from "../../Assets/Projects/smartstock/02_commandes.jpg";
-import smartstock3 from "../../Assets/Projects/smartstock/03_alarme.jpg";
-import smartstock4 from "../../Assets/Projects/smartstock/04_produit.jpg";
-import smartstock5 from "../../Assets/Projects/smartstock/05_fiabilite.jpg";
+import romaine1 from "../../Assets/Projects/romaine/01_cuisine.jpg";
+import romaine2 from "../../Assets/Projects/romaine/02_commandes.jpg";
+import romaine3 from "../../Assets/Projects/romaine/03_alarme.jpg";
+import romaine4 from "../../Assets/Projects/romaine/04_produit.jpg";
+import romaine5 from "../../Assets/Projects/romaine/05_fiabilite.jpg";
 import resistome from "../../Assets/Projects/resistome.jpg";
 import resistome1 from "../../Assets/Projects/resistome/01_outil.jpg";
 import resistome2 from "../../Assets/Projects/resistome/02_carte.jpg";
@@ -31,7 +31,7 @@ import ymmersionWeb from "../../Assets/Projects/ymmersion_web.jpg";
 import olist from "../../Assets/Projects/olist.jpg";
 import swarmPrediction from "../../Assets/Projects/swarm_prediction.png";
 import bacQuiz from "../../Assets/Projects/bac_quiz.png";
-import techYnov from "../../Assets/Projects/tech_ynov.png";
+import techYnov from "../../Assets/Projects/tech_ynov.jpg";
 import scandiag from "../../Assets/Projects/scandiag.jpg";
 import codeRouteTn from "../../Assets/Projects/code_route_tn.png";
 import frostDays from "../../Assets/Projects/frost_days.jpg";
@@ -47,7 +47,6 @@ import clipup from "../../Assets/Projects/clipup.jpg";
 import tiktokStudio from "../../Assets/Projects/tiktok_studio.jpg";
 import canetterie from "../../Assets/Projects/canetterie.jpg";
 import pool3d from "../../Assets/Projects/pool_3d.jpg";
-import Reveal from "../Reveal";
 
 // Chaque carte a son titre et sa description en français et en anglais.
 // live: true = site réellement en ligne et utilisable (vérifié à la main).
@@ -56,18 +55,18 @@ const SECTIONS = [
     title: { fr: "IA & Data Science", en: "AI & Data Science" },
     projects: [
       {
-        imgPath: smartstock1,
-        title: { fr: "SmartStock", en: "SmartStock" },
+        imgPath: romaine1,
+        title: { fr: "Romaine", en: "Romaine" },
         sub: {
           fr: "Une réserve de restaurant qui se compte toute seule",
           en: "A restaurant pantry that counts itself",
         },
         description: {
-          fr: "Dans une cuisine, le stock est souvent un cahier : on compte le soir, fatigué, on découvre le samedi qu'il manque du beurre et on jette le lait commandé au cas où. Ici, personne ne saisit de quantité. Chaque bac est posé sur une balance reliée à un ESP32 : se servir, c'est déjà enregistrer la sortie. Le plus dur a été d'apprendre au logiciel qu'un bac soulevé n'est pas un bac vide. Il prévoit ensuite la consommation, prépare le bon de commande et prévient si la chambre froide se réchauffe. Rejoué sur six mois de vraies ventes d'une boulangerie, il divise les ruptures par deux par rapport à un seuil fixe serré (46 contre 94), avec moins de pertes et moins de stock. Prochaine étape : le brancher sur une vraie balance. Pour l'instant le firmware compile, mais les capteurs sont simulés. MQTT, PostgreSQL, FastAPI, LightGBM, React.",
-          en: "In a kitchen, stock is often a notebook: you count at night, tired, find out on Saturday that the butter is gone, and throw away the milk ordered just in case. Here nobody types a quantity. Each bin sits on a scale wired to an ESP32: taking some is already recording it. The hardest part was teaching the software that a lifted bin is not an empty one. It then forecasts usage, prepares the purchase order and warns when the cold room heats up. Replayed on six months of real bakery sales, it halves stockouts compared with a tight fixed threshold (46 vs 94), with less waste and less stock. Next step: a real scale. For now the firmware compiles, but the sensors are simulated. MQTT, PostgreSQL, FastAPI, LightGBM, React.",
+          fr: "Dans une cuisine, le stock est souvent un cahier : on compte le soir, fatigué, on découvre le samedi qu'il manque du beurre et on jette le lait commandé au cas où. Ici, personne ne saisit de quantité. Chaque bac est posé sur une balance reliée à un ESP32 : se servir, c'est déjà enregistrer la sortie. Le plus dur a été d'apprendre au logiciel qu'un bac soulevé n'est pas un bac vide. Il prévoit ensuite la consommation, prépare le bon de commande et prévient si la chambre froide se réchauffe. Rejoué sur six mois de vraies ventes d'une boulangerie, il divise les ruptures par deux par rapport à un seuil fixe serré (46 contre 94), avec moins de pertes et moins de stock. Le nom vient de la balance romaine des marchés, dont le poids coulisse sur un fléau : l'écran principal marche pareil. Prochaine étape : le brancher sur une vraie balance. Pour l'instant le firmware compile, mais les capteurs sont simulés. MQTT, PostgreSQL, FastAPI, LightGBM, React.",
+          en: "In a kitchen, stock is often a notebook: you count at night, tired, find out on Saturday that the butter is gone, and throw away the milk ordered just in case. Here nobody types a quantity. Each bin sits on a scale wired to an ESP32: taking some is already recording it. The hardest part was teaching the software that a lifted bin is not an empty one. It then forecasts usage, prepares the purchase order and warns when the cold room heats up. Replayed on six months of real bakery sales, it halves stockouts compared with a tight fixed threshold (46 vs 94), with less waste and less stock. The name comes from the balance romaine, the market scale with a sliding weight: the main screen works the same way. Next step: a real scale. For now the firmware compiles, but the sensors are simulated. MQTT, PostgreSQL, FastAPI, LightGBM, React.",
         },
-        ghLink: "https://github.com/baluva/smartstock",
-        demoLink: "https://baluva.github.io/smartstock/",
+        ghLink: "https://github.com/baluva/romaine",
+        demoLink: "https://baluva.github.io/romaine/",
         sources: [
           {
             label: { fr: "French bakery daily sales (Kaggle)", en: "French bakery daily sales (Kaggle)" },
@@ -76,11 +75,11 @@ const SECTIONS = [
           },
         ],
         gallery: [
-          { src: smartstock1, caption: { fr: "La réserve vue par les balances : le trait pointillé est le besoin jusqu'à la livraison suivante", en: "The pantry as the scales see it: the dashed line is what is needed until the next delivery" } },
-          { src: smartstock2, caption: { fr: "Les bons de commande du jour, avec le calcul derrière chaque quantité", en: "Today's purchase orders, with the reasoning behind each quantity" } },
-          { src: smartstock3, caption: { fr: "Porte mal fermée (incident simulé) : l'alarme se déclenche après 15 minutes", en: "Door left ajar (simulated incident): the alarm fires after 15 minutes" } },
-          { src: smartstock4, caption: { fr: "Un produit : consommation mesurée, prévision et lots à utiliser d'abord", en: "One product: measured usage, forecast and which batches to use first" } },
-          { src: smartstock5, caption: { fr: "La fiabilité, mois par mois, y compris là où une simple moyenne fait mieux", en: "Reliability month by month, including where a simple average does better" } },
+          { src: romaine1, caption: { fr: "Un fléau par produit, gradué en jours : le poids s'arrête au jour où le produit manquera", en: "One beam per product, marked in days: the weight stops on the day the product runs out" } },
+          { src: romaine2, caption: { fr: "Les bons de commande du jour, avec le calcul derrière chaque quantité", en: "Today's purchase orders, with the reasoning behind each quantity" } },
+          { src: romaine3, caption: { fr: "Porte mal fermée (incident simulé) : l'alarme se déclenche après 15 minutes", en: "Door left ajar (simulated incident): the alarm fires after 15 minutes" } },
+          { src: romaine4, caption: { fr: "Un produit : consommation mesurée, prévision et lots à utiliser d'abord", en: "One product: measured usage, forecast and which batches to use first" } },
+          { src: romaine5, caption: { fr: "La fiabilité, mois par mois, y compris là où une simple moyenne fait mieux", en: "Reliability month by month, including where a simple average does better" } },
         ],
       },
       {
@@ -186,6 +185,10 @@ const SECTIONS = [
           en: "A model that forecasts France's electricity consumption for the next day, every day, in production, scored against RTE's official forecast. Daily GitHub Actions pipeline, dbt + DuckDB warehouse, LightGBM, a 3.5-year backtest using the weather as it was forecast the day before, leakage test, drift monitoring and automatic retraining, FastAPI API. Honest result: 1.90% error vs. 1.97% for RTE, but RTE misses by less on the hard days. And the README tells the story of the bug that made me think I was beating RTE by 25%.",
         },
         ghLink: "https://github.com/baluva/wattcast",
+        gallery: [
+          { src: wattcast, caption: { fr: "Une semaine à l'erreur médiane du backtest, prévue avec la météo connue la veille", en: "A week with the backtest's median error, forecast with the weather known the day before (chart in French)" } },
+          { src: wattcastCold, caption: { fr: "Novembre 2025 : la température chute, WattCast sous-estime et RTE fait bien mieux", en: "November 2025: temperatures drop, WattCast undershoots and RTE does much better (chart in French)" } },
+        ],
       },
       {
         imgPath: supplyPulse,
@@ -625,40 +628,11 @@ const SECTIONS = [
 export const ALL_PROJECTS = SECTIONS.flatMap((section) => section.projects);
 export const LIVE_COUNT = ALL_PROJECTS.filter((p) => p.live).length;
 
-export function renderCard(p, t, i = 0) {
-  const repo = repoFromLink(p.ghLink);
+function Choice({ label, value, options, onChange }) {
   return (
-    <Col md={4} className="project-card" key={p.title.en}>
-      <ProjectCard
-        imgPath={p.imgPath}
-        isBlog={false}
-        title={t(p.title)}
-        sub={p.sub && t(p.sub)}
-        description={t(p.description)}
-        ghLink={p.ghLink}
-        demoLink={p.demoLink}
-        gallery={p.gallery}
-        sources={p.sources}
-        live={p.live}
-        repo={repo}
-        delay={(i % 3) * 120}
-        activity={activityFor(repo)}
-      />
-    </Col>
-  );
-}
-
-function Segmented({ label, value, options, onChange }) {
-  return (
-    <div className="proj-seg" role="group" aria-label={label}>
+    <div className="choice" role="group" aria-label={label}>
       {options.map((o) => (
-        <button
-          key={o.value}
-          type="button"
-          className={value === o.value ? "active" : ""}
-          aria-pressed={value === o.value}
-          onClick={() => onChange(o.value)}
-        >
+        <button key={o.value} type="button" aria-pressed={value === o.value} onClick={() => onChange(o.value)}>
           {o.label}
         </button>
       ))}
@@ -675,73 +649,53 @@ function Projects() {
   if (order === "recent") {
     visible.sort((a, b) => lastUpdateOf(repoFromLink(b.ghLink)) - lastUpdateOf(repoFromLink(a.ghLink)));
   }
+  const grid = (projects) => (
+    <div className="project-grid">
+      {projects.map((p) => <ProjectCard key={p.title.en} project={p} />)}
+    </div>
+  );
 
   return (
-    <Container fluid className="project-section">
-      <Container>
-        <Reveal>
-          <h1 className="project-heading arc-underline">
-            {t({ fr: "Projets", en: "Projects" })}
-          </h1>
-        </Reveal>
-        <p style={{ color: "white" }}>
-          {t({
-            fr: "Une sélection de mes projets en IA & Data Science, puis mes projets de développement (Go, Python, jeux).",
-            en: "A selection of my AI & Data Science projects, followed by my development projects (Go, Python, games).",
-          })}
-        </p>
+    <main className="wrap page">
+      <h1>{t({ fr: "Projets", en: "Projects" })}</h1>
+      <p className="page-lead">
+        {t({
+          fr: "Des outils data et IA d'abord, puis des sites, des jeux et de l'électronique. Certains sont en ligne et servent vraiment, d'autres m'ont surtout appris quelque chose.",
+          en: "Data and AI tools first, then websites, games and electronics. Some are live and in real use, others mostly taught me something.",
+        })}
+      </p>
 
-        <div className="proj-toolbar">
-          <Segmented
-            label={t({ fr: "Afficher", en: "Show" })}
-            value={show}
-            onChange={setShow}
-            options={[
-              { value: "all", label: t({ fr: `Tous (${ALL_PROJECTS.length})`, en: `All (${ALL_PROJECTS.length})` }) },
-              { value: "live", label: t({ fr: `En production (${LIVE_COUNT})`, en: `In production (${LIVE_COUNT})` }) },
-            ]}
-          />
-          <Segmented
-            label={t({ fr: "Trier", en: "Sort" })}
-            value={order}
-            onChange={setOrder}
-            options={[
-              { value: "category", label: t({ fr: "Par catégorie", en: "By category" }) },
-              { value: "recent", label: t({ fr: "Modifiés récemment", en: "Recently updated" }) },
-            ]}
-          />
-        </div>
-        {show === "live" && (
-          <p className="proj-hint">
-            {t({
-              fr: "Ces sites sont en ligne et utilisables dès maintenant.",
-              en: "These sites are live and usable right now.",
-            })}
-          </p>
-        )}
+      <div className="choices">
+        <Choice
+          label={t({ fr: "Afficher", en: "Show" })}
+          value={show}
+          onChange={setShow}
+          options={[
+            { value: "all", label: t({ fr: `Les ${ALL_PROJECTS.length} projets`, en: `All ${ALL_PROJECTS.length} projects` }) },
+            { value: "live", label: t({ fr: `Les ${LIVE_COUNT} en production`, en: `The ${LIVE_COUNT} in production` }) },
+          ]}
+        />
+        <Choice
+          label={t({ fr: "Trier", en: "Sort" })}
+          value={order}
+          onChange={setOrder}
+          options={[
+            { value: "category", label: t({ fr: "Par thème", en: "By theme" }) },
+            { value: "recent", label: t({ fr: "Les plus récents", en: "Most recent" }) },
+          ]}
+        />
+      </div>
 
-        {/* Filtre ou tri actif : une seule grille ; sinon, les sections par catégorie. */}
-        {show === "live" || order === "recent" ? (
-          <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-            {visible.map((p, i) => renderCard(p, t, i))}
-          </Row>
-        ) : (
-          SECTIONS.map((section, si) => (
-            <React.Fragment key={section.title.en}>
-              <h3
-                className="purple"
-                style={{ marginTop: si === 0 ? "10px" : "30px", marginBottom: "20px" }}
-              >
-                {t(section.title)}
-              </h3>
-              <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-                {section.projects.map((p, i) => renderCard(p, t, i))}
-              </Row>
-            </React.Fragment>
-          ))
-        )}
-      </Container>
-    </Container>
+      {/* Filtre ou tri actif : une seule grille ; sinon, les sections par thème. */}
+      {show === "live" || order === "recent"
+        ? grid(visible)
+        : SECTIONS.map((section) => (
+            <section key={section.title.en}>
+              <h2 className="project-section">{t(section.title)}</h2>
+              {grid(section.projects)}
+            </section>
+          ))}
+    </main>
   );
 }
 
