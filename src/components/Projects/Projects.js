@@ -12,11 +12,15 @@ import promptBooster from "../../Assets/Projects/prompt_booster.png";
 import supplyPulse from "../../Assets/Projects/supplypulse.png";
 import wattcast from "../../Assets/Projects/wattcast.jpg";
 import parcit from "../../Assets/Projects/parcit.jpg";
+import smartstock1 from "../../Assets/Projects/smartstock/01_cuisine.jpg";
+import smartstock2 from "../../Assets/Projects/smartstock/02_commandes.jpg";
+import smartstock3 from "../../Assets/Projects/smartstock/03_alarme.jpg";
+import smartstock4 from "../../Assets/Projects/smartstock/04_produit.jpg";
+import smartstock5 from "../../Assets/Projects/smartstock/05_fiabilite.jpg";
 import resistome from "../../Assets/Projects/resistome.jpg";
 import resistome1 from "../../Assets/Projects/resistome/01_outil.jpg";
 import resistome2 from "../../Assets/Projects/resistome/02_carte.jpg";
 import resistome3 from "../../Assets/Projects/resistome/03_validation.jpg";
-import resistome4 from "../../Assets/Projects/resistome/04_probleme.jpg";
 import resistome5 from "../../Assets/Projects/resistome/05_genomes.jpg";
 import videoInsight from "../../Assets/Projects/videoinsight.jpg";
 import obesityEda from "../../Assets/Projects/obesity_eda.jpg";
@@ -37,9 +41,6 @@ import soukBvmt from "../../Assets/Projects/souk_bvmt.png";
 import sawtna from "../../Assets/Projects/sawtna.png";
 import mapsProspector from "../../Assets/Projects/maps_prospector.jpg";
 import companySqlAgents from "../../Assets/Projects/company_sql_agents.jpg";
-import companySql1 from "../../Assets/Projects/company_sql_agents/01-architecture.jpg";
-import companySql2 from "../../Assets/Projects/company_sql_agents/09-execution-claude.jpg";
-import companySql3 from "../../Assets/Projects/company_sql_agents/03-apercu-ecriture.jpg";
 import companySql4 from "../../Assets/Projects/company_sql_agents/10-graphique-genere.jpg";
 
 import clipup from "../../Assets/Projects/clipup.jpg";
@@ -55,18 +56,46 @@ const SECTIONS = [
     title: { fr: "IA & Data Science", en: "AI & Data Science" },
     projects: [
       {
+        imgPath: smartstock1,
+        title: { fr: "SmartStock", en: "SmartStock" },
+        sub: {
+          fr: "Une réserve de restaurant qui se compte toute seule",
+          en: "A restaurant pantry that counts itself",
+        },
+        description: {
+          fr: "Dans une cuisine, le stock est souvent un cahier : on compte le soir, fatigué, on découvre le samedi qu'il manque du beurre et on jette le lait commandé au cas où. Ici, personne ne saisit de quantité. Chaque bac est posé sur une balance reliée à un ESP32 : se servir, c'est déjà enregistrer la sortie. Le plus dur a été d'apprendre au logiciel qu'un bac soulevé n'est pas un bac vide. Il prévoit ensuite la consommation, prépare le bon de commande et prévient si la chambre froide se réchauffe. Rejoué sur six mois de vraies ventes d'une boulangerie, il divise les ruptures par deux par rapport à un seuil fixe serré (46 contre 94), avec moins de pertes et moins de stock. Prochaine étape : le brancher sur une vraie balance. Pour l'instant le firmware compile, mais les capteurs sont simulés. MQTT, PostgreSQL, FastAPI, LightGBM, React.",
+          en: "In a kitchen, stock is often a notebook: you count at night, tired, find out on Saturday that the butter is gone, and throw away the milk ordered just in case. Here nobody types a quantity. Each bin sits on a scale wired to an ESP32: taking some is already recording it. The hardest part was teaching the software that a lifted bin is not an empty one. It then forecasts usage, prepares the purchase order and warns when the cold room heats up. Replayed on six months of real bakery sales, it halves stockouts compared with a tight fixed threshold (46 vs 94), with less waste and less stock. Next step: a real scale. For now the firmware compiles, but the sensors are simulated. MQTT, PostgreSQL, FastAPI, LightGBM, React.",
+        },
+        ghLink: "https://github.com/baluva/smartstock",
+        demoLink: "https://baluva.github.io/smartstock/",
+        sources: [
+          {
+            label: { fr: "French bakery daily sales (Kaggle)", en: "French bakery daily sales (Kaggle)" },
+            note: { fr: "234 005 lignes de ventes, 2021-2022 ; recettes estimées", en: "234,005 sales lines, 2021-2022; estimated recipes" },
+            url: "https://www.kaggle.com/datasets/matthieugimbert/french-bakery-daily-sales",
+          },
+        ],
+        gallery: [
+          { src: smartstock1, caption: { fr: "La réserve vue par les balances : le trait pointillé est le besoin jusqu'à la livraison suivante", en: "The pantry as the scales see it: the dashed line is what is needed until the next delivery" } },
+          { src: smartstock2, caption: { fr: "Les bons de commande du jour, avec le calcul derrière chaque quantité", en: "Today's purchase orders, with the reasoning behind each quantity" } },
+          { src: smartstock3, caption: { fr: "Porte mal fermée (incident simulé) : l'alarme se déclenche après 15 minutes", en: "Door left ajar (simulated incident): the alarm fires after 15 minutes" } },
+          { src: smartstock4, caption: { fr: "Un produit : consommation mesurée, prévision et lots à utiliser d'abord", en: "One product: measured usage, forecast and which batches to use first" } },
+          { src: smartstock5, caption: { fr: "La fiabilité, mois par mois, y compris là où une simple moyenne fait mieux", en: "Reliability month by month, including where a simple average does better" } },
+        ],
+      },
+      {
         imgPath: resistome,
         title: {
           fr: "Résistome",
           en: "Résistome",
         },
         sub: {
-          fr: "Choisir un antibiotique sans antibiogramme",
-          en: "Choosing an antibiotic without an antibiogram",
+          fr: "Quel antibiotique donner avant la réponse du labo ?",
+          en: "Which antibiotic to give before the lab answers?",
         },
         description: {
-          fr: "Projet mené avec Sara Barbirou (CMI, immunologie). Le problème : un antibiogramme prend 48 à 72 h et beaucoup d'hôpitaux n'en font pas, alors le médecin choisit un antibiotique à l'aveugle ; s'il se trompe le traitement échoue, s'il prend par réflexe un antibiotique de dernier recours il nourrit la résistance. L'outil part des données de surveillance de l'OMS (GLASS, 109 pays) et calcule, pour un pays et une infection, la probabilité que chaque antibiotique marche, avec un modèle bayésien qui donne un intervalle d'incertitude. Il recommande ensuite le spectre le plus étroit qui suffit, dans l'ordre AWaRe de l'OMS. Je l'ai validé honnêtement : réglé sur 2022, testé sur 2023 jamais vue, 96 % des valeurs tombent dans l'intervalle prédit et 153 recommandations sur 158 tiennent. Ce que ça montre : pour une infection urinaire, dans 52 pays sur 75, le premier antibiotique suivi par l'OMS qui marche dans 80 % des cas est déjà un carbapénème. Une seconde partie lit 1,7 million de génomes NCBI pour comprendre quels gènes causent ces résistances. Python, Playwright, LightGBM, Streamlit.",
-          en: "Project built with Sara Barbirou (CMI, immunology). The problem: an antibiogram takes 48 to 72 hours and many hospitals don't run one, so doctors pick an antibiotic blind; if they're wrong the treatment fails, if they reach for a last-resort drug by reflex they fuel tomorrow's resistance. The tool starts from WHO surveillance data (GLASS, 109 countries) and computes, for a country and an infection, the probability that each antibiotic works, with a Bayesian model that gives an uncertainty interval. It then recommends the narrowest spectrum that is enough, following the WHO AWaRe order. I validated it honestly: tuned on 2022, tested on unseen 2023, 96% of values fall inside the predicted interval and 153 of 158 recommendations still hold. What it shows: for a urinary tract infection, in 52 of 75 countries the first WHO-monitored antibiotic that works in 80% of cases is already a carbapenem. A second part reads 1.7 million NCBI genomes to understand which genes drive this resistance. Python, Playwright, LightGBM, Streamlit.",
+          fr: "Un patient arrive avec une infection. Le labo dira dans deux ou trois jours quel antibiotique marche, mais il faut traiter maintenant. Trop faible, le traitement échoue ; trop fort, on use les derniers antibiotiques qui marchent encore. Avec Sara Barbirou, étudiante en immunologie, on a construit un outil pour ce moment-là : on choisit un pays et une infection, il estime les chances de chaque antibiotique à partir des données de l'OMS et propose le plus ciblé qui suffit. Testé sur 2023, une année qu'il n'avait jamais vue, 153 de ses 158 recommandations tenaient toujours. Et la carte fait réfléchir : pour une infection urinaire, dans 52 pays sur 75, le premier antibiotique suivi par l'OMS qui suffit fait déjà partie des carbapénèmes, qu'on voudrait garder en réserve.",
+          en: "A patient comes in with an infection. The lab will say in two or three days which antibiotic works, but treatment has to start now. Too weak and it fails; too strong and we wear out the last antibiotics that still work. With Sara Barbirou, an immunology student, I built a tool for that moment: pick a country and an infection, it estimates each antibiotic's chances from WHO data and suggests the most targeted one that is enough. Tested on 2023, a year it had never seen, 153 of its 158 recommendations still held. And the map is sobering: for a urinary tract infection, in 52 of 75 countries, the first WHO-monitored antibiotic that is enough is already a carbapenem, a family we would rather keep in reserve.",
         },
         ghLink: "https://github.com/baluva/resistome",
         sources: [
@@ -90,7 +119,6 @@ const SECTIONS = [
           { src: resistome1, caption: { fr: "L'outil : recommandation et couverture de chaque antibiotique (Tunisie, infection urinaire)", en: "The tool: recommendation and coverage of each antibiotic (Tunisia, UTI)" } },
           { src: resistome2, caption: { fr: "Carte mondiale : catégorie du premier antibiotique qui suffit", en: "World map: category of the first antibiotic that is enough" } },
           { src: resistome3, caption: { fr: "Validation sur 2023 : prédit contre observé, réglage des paramètres", en: "Validation on 2023: predicted vs observed, parameter tuning" } },
-          { src: resistome4, caption: { fr: "Le problème et la démarche", en: "The problem and the approach" } },
           { src: resistome5, caption: { fr: "Génomes : prédire l'antibiogramme depuis l'ADN", en: "Genomes: predicting the antibiogram from DNA" } },
         ],
       },
@@ -110,9 +138,6 @@ const SECTIONS = [
         },
         ghLink: "https://github.com/baluva/company-sql-agents",
         gallery: [
-          { src: companySql1, caption: { fr: "Architecture : les agents passent toujours par le serveur MCP", en: "Architecture: agents always go through the MCP server" } },
-          { src: companySql2, caption: { fr: "Une vraie exécution : deux agents data-analyst en parallèle", en: "A real run: two data-analyst agents in parallel" } },
-          { src: companySql3, caption: { fr: "Écriture : aperçu dans une transaction annulée avant tout accord", en: "Writes: preview in a rolled-back transaction before any approval" } },
           { src: companySql4, caption: { fr: "Graphique généré par l'agent report-builder", en: "Chart produced by the report-builder agent" } },
         ],
       },

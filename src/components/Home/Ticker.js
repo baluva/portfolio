@@ -3,6 +3,7 @@ import { useLang } from "../../i18n";
 
 // Bandeau défilant : les résultats réels des projets, pas des slogans.
 const ITEMS = [
+  { fr: "SmartStock · deux fois moins de ruptures en simulation", en: "SmartStock · half the stockouts in simulation" },
   { fr: "WattCast · 1,90 % d'erreur contre 1,97 % pour RTE", en: "WattCast · 1.90% error vs 1.97% for RTE" },
   { fr: "Résistome · données OMS de 109 pays", en: "Résistome · WHO data from 109 countries" },
   { fr: "Code Route TN · 11 805 questions en ligne", en: "Code Route TN · 11,805 questions live" },

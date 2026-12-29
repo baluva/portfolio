@@ -6,7 +6,7 @@ import { ALL_PROJECTS, renderCard } from "../Projects/Projects";
 import Reveal from "../Reveal";
 
 // Les trois projets mis en avant sur l'accueil, repérés par leur dépôt.
-const FEATURED = ["baluva/resistome", "baluva/wattcast", "baluva/code-route-tn"];
+const FEATURED = ["baluva/smartstock", "baluva/resistome", "baluva/wattcast"];
 
 function Featured() {
   const { t } = useLang();
@@ -24,8 +24,8 @@ function Featured() {
         </Reveal>
         <p className="home-featured-sub">
           {t({
-            fr: "Un outil pour choisir un antibiotique sans antibiogramme, un modèle en production comparé à RTE, une appli utilisée en Tunisie.",
-            en: "A tool to choose an antibiotic without an antibiogram, a production model benchmarked against RTE, an app used in Tunisia.",
+            fr: "Une réserve de restaurant qui se compte toute seule, un outil pour choisir un antibiotique avant la réponse du labo, un modèle en production comparé à RTE.",
+            en: "A restaurant pantry that counts itself, a tool to choose an antibiotic before the lab answers, a production model benchmarked against RTE.",
           })}
         </p>
         <Row style={{ justifyContent: "center" }}>{projects.map((p, i) => renderCard(p, t, i))}</Row>
