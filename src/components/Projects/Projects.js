@@ -1,7 +1,8 @@
 import React, { useState } from "react";
+import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import { useLang } from "../../i18n";
-import { repoFromLink, lastUpdateOf } from "./activity";
+import { repoFromLink, activityFor, lastUpdateOf } from "./activity";
 import messiAnalytics from "../../Assets/Projects/messi_analytics.png";
 import spotifApi from "../../Assets/Projects/spotifapi.png";
 import insightHub from "../../Assets/Projects/insight_hub.png";
@@ -47,6 +48,8 @@ import clipup from "../../Assets/Projects/clipup.jpg";
 import tiktokStudio from "../../Assets/Projects/tiktok_studio.jpg";
 import canetterie from "../../Assets/Projects/canetterie.jpg";
 import pool3d from "../../Assets/Projects/pool_3d.jpg";
+
+import Reveal from "../Reveal";
 
 // Chaque carte a son titre et sa description en français et en anglais.
 // live: true = site réellement en ligne et utilisable (vérifié à la main).
@@ -628,11 +631,40 @@ const SECTIONS = [
 export const ALL_PROJECTS = SECTIONS.flatMap((section) => section.projects);
 export const LIVE_COUNT = ALL_PROJECTS.filter((p) => p.live).length;
 
-function Choice({ label, value, options, onChange }) {
+export function renderCard(p, t, i = 0) {
+  const repo = repoFromLink(p.ghLink);
   return (
-    <div className="choice" role="group" aria-label={label}>
+    <Col md={4} className="project-card" key={p.title.en}>
+      <ProjectCard
+        imgPath={p.imgPath}
+        isBlog={false}
+        title={t(p.title)}
+        sub={p.sub && t(p.sub)}
+        description={t(p.description)}
+        ghLink={p.ghLink}
+        demoLink={p.demoLink}
+        gallery={p.gallery}
+        sources={p.sources}
+        live={p.live}
+        repo={repo}
+        delay={(i % 3) * 120}
+        activity={activityFor(repo)}
+      />
+    </Col>
+  );
+}
+
+function Segmented({ label, value, options, onChange }) {
+  return (
+    <div className="proj-seg" role="group" aria-label={label}>
       {options.map((o) => (
-        <button key={o.value} type="button" aria-pressed={value === o.value} onClick={() => onChange(o.value)}>
+        <button
+          key={o.value}
+          type="button"
+          className={value === o.value ? "active" : ""}
+          aria-pressed={value === o.value}
+          onClick={() => onChange(o.value)}
+        >
           {o.label}
         </button>
       ))}
@@ -649,53 +681,73 @@ function Projects() {
   if (order === "recent") {
     visible.sort((a, b) => lastUpdateOf(repoFromLink(b.ghLink)) - lastUpdateOf(repoFromLink(a.ghLink)));
   }
-  const grid = (projects) => (
-    <div className="project-grid">
-      {projects.map((p) => <ProjectCard key={p.title.en} project={p} />)}
-    </div>
-  );
 
   return (
-    <main className="wrap page">
-      <h1>{t({ fr: "Projets", en: "Projects" })}</h1>
-      <p className="page-lead">
-        {t({
-          fr: "Des outils data et IA d'abord, puis des sites, des jeux et de l'électronique. Certains sont en ligne et servent vraiment, d'autres m'ont surtout appris quelque chose.",
-          en: "Data and AI tools first, then websites, games and electronics. Some are live and in real use, others mostly taught me something.",
-        })}
-      </p>
+    <Container fluid className="project-section">
+      <Container>
+        <Reveal>
+          <h1 className="project-heading arc-underline">
+            {t({ fr: "Projets", en: "Projects" })}
+          </h1>
+        </Reveal>
+        <p style={{ color: "white" }}>
+          {t({
+            fr: "Une sélection de mes projets en IA & Data Science, puis mes projets de développement (Go, Python, jeux).",
+            en: "A selection of my AI & Data Science projects, followed by my development projects (Go, Python, games).",
+          })}
+        </p>
 
-      <div className="choices">
-        <Choice
-          label={t({ fr: "Afficher", en: "Show" })}
-          value={show}
-          onChange={setShow}
-          options={[
-            { value: "all", label: t({ fr: `Les ${ALL_PROJECTS.length} projets`, en: `All ${ALL_PROJECTS.length} projects` }) },
-            { value: "live", label: t({ fr: `Les ${LIVE_COUNT} en production`, en: `The ${LIVE_COUNT} in production` }) },
-          ]}
-        />
-        <Choice
-          label={t({ fr: "Trier", en: "Sort" })}
-          value={order}
-          onChange={setOrder}
-          options={[
-            { value: "category", label: t({ fr: "Par thème", en: "By theme" }) },
-            { value: "recent", label: t({ fr: "Les plus récents", en: "Most recent" }) },
-          ]}
-        />
-      </div>
+        <div className="proj-toolbar">
+          <Segmented
+            label={t({ fr: "Afficher", en: "Show" })}
+            value={show}
+            onChange={setShow}
+            options={[
+              { value: "all", label: t({ fr: `Tous (${ALL_PROJECTS.length})`, en: `All (${ALL_PROJECTS.length})` }) },
+              { value: "live", label: t({ fr: `En production (${LIVE_COUNT})`, en: `In production (${LIVE_COUNT})` }) },
+            ]}
+          />
+          <Segmented
+            label={t({ fr: "Trier", en: "Sort" })}
+            value={order}
+            onChange={setOrder}
+            options={[
+              { value: "category", label: t({ fr: "Par catégorie", en: "By category" }) },
+              { value: "recent", label: t({ fr: "Modifiés récemment", en: "Recently updated" }) },
+            ]}
+          />
+        </div>
+        {show === "live" && (
+          <p className="proj-hint">
+            {t({
+              fr: "Ces sites sont en ligne et utilisables dès maintenant.",
+              en: "These sites are live and usable right now.",
+            })}
+          </p>
+        )}
 
-      {/* Filtre ou tri actif : une seule grille ; sinon, les sections par thème. */}
-      {show === "live" || order === "recent"
-        ? grid(visible)
-        : SECTIONS.map((section) => (
-            <section key={section.title.en}>
-              <h2 className="project-section">{t(section.title)}</h2>
-              {grid(section.projects)}
-            </section>
-          ))}
-    </main>
+        {/* Filtre ou tri actif : une seule grille ; sinon, les sections par catégorie. */}
+        {show === "live" || order === "recent" ? (
+          <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+            {visible.map((p, i) => renderCard(p, t, i))}
+          </Row>
+        ) : (
+          SECTIONS.map((section, si) => (
+            <React.Fragment key={section.title.en}>
+              <h3
+                className="purple"
+                style={{ marginTop: si === 0 ? "10px" : "30px", marginBottom: "20px" }}
+              >
+                {t(section.title)}
+              </h3>
+              <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+                {section.projects.map((p, i) => renderCard(p, t, i))}
+              </Row>
+            </React.Fragment>
+          ))
+        )}
+      </Container>
+    </Container>
   );
 }
 
