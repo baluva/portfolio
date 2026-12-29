@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.29fdcf69.css",
-    "main.js": "/portfolio/static/js/main.e9d8a6e3.js",
+    "main.css": "/portfolio/static/css/main.29f9e9e5.css",
+    "main.js": "/portfolio/static/js/main.a479a767.js",
     "static/js/787.1ed0c42c.chunk.js": "/portfolio/static/js/787.1ed0c42c.chunk.js",
     "static/media/magic_autos.png": "/portfolio/static/media/magic_autos.dd13db7c11055aea58db.png",
     "static/media/tech_ynov.jpg": "/portfolio/static/media/tech_ynov.7236d6e6abbdf32f674b.jpg",
@@ -51,12 +51,13 @@
     "static/media/crypto_tracker.jpg": "/portfolio/static/media/crypto_tracker.c6b6f1bff2b02f06b1b5.jpg",
     "static/media/insight_hub.png": "/portfolio/static/media/insight_hub.46e8c3be6821451f701b.png",
     "index.html": "/portfolio/index.html",
-    "main.29fdcf69.css.map": "/portfolio/static/css/main.29fdcf69.css.map",
-    "main.e9d8a6e3.js.map": "/portfolio/static/js/main.e9d8a6e3.js.map",
+    "static/media/pre.svg": "/portfolio/static/media/pre.4410c5baaa673cc131da.svg",
+    "main.29f9e9e5.css.map": "/portfolio/static/css/main.29f9e9e5.css.map",
+    "main.a479a767.js.map": "/portfolio/static/js/main.a479a767.js.map",
     "787.1ed0c42c.chunk.js.map": "/portfolio/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.29fdcf69.css",
-    "static/js/main.e9d8a6e3.js"
+    "static/css/main.29f9e9e5.css",
+    "static/js/main.a479a767.js"
   ]
 }
