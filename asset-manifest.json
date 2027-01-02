@@ -1,12 +1,12 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.77c6a436.css",
-    "main.js": "/portfolio/static/js/main.6cd8a424.js",
+    "main.js": "/portfolio/static/js/main.864d5ada.js",
     "static/js/787.1ed0c42c.chunk.js": "/portfolio/static/js/787.1ed0c42c.chunk.js",
     "static/media/magic_autos.png": "/portfolio/static/media/magic_autos.dd13db7c11055aea58db.png",
     "static/media/tech_ynov.jpg": "/portfolio/static/media/tech_ynov.7236d6e6abbdf32f674b.jpg",
-    "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.c30d3f0cb14b447e56b8.pdf",
-    "static/media/CV_Louey_Barbirou_EN.pdf": "/portfolio/static/media/CV_Louey_Barbirou_EN.b0510ae5c86145f731eb.pdf",
+    "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.b71438ea02a645c245b8.pdf",
+    "static/media/CV_Louey_Barbirou_EN.pdf": "/portfolio/static/media/CV_Louey_Barbirou_EN.d5c2d9347990ead23f8f.pdf",
     "static/media/profile.jpg": "/portfolio/static/media/profile.9791a15f34d62a89efc8.jpg",
     "static/media/ytech_docbase.jpg": "/portfolio/static/media/ytech_docbase.b712ace6498aa2f22ff2.jpg",
     "static/media/swarm_prediction.png": "/portfolio/static/media/swarm_prediction.22f3fe15f9cd0c92b741.png",
@@ -42,6 +42,8 @@
     "static/media/parcit.jpg": "/portfolio/static/media/parcit.cff9ff71368dc569da70.jpg",
     "static/media/spotifapi.png": "/portfolio/static/media/spotifapi.24d3a119988e13201474.png",
     "static/media/obesity_eda.jpg": "/portfolio/static/media/obesity_eda.7147adfd018e9bbea69c.jpg",
+    "static/media/egapro_maternite.png": "/portfolio/static/media/egapro_maternite.527795f371da55f9f7ae.png",
+    "static/media/egapro.png": "/portfolio/static/media/egapro.91cb48955bd1d08c8eaf.png",
     "static/media/02_carte.jpg": "/portfolio/static/media/02_carte.8614e1c38d4b8d8fbbcd.jpg",
     "static/media/resistome.jpg": "/portfolio/static/media/resistome.8614e1c38d4b8d8fbbcd.jpg",
     "static/media/puissance4.jpg": "/portfolio/static/media/puissance4.0f9ed5a19188cca6fb61.jpg",
@@ -53,11 +55,11 @@
     "index.html": "/portfolio/index.html",
     "static/media/pre.svg": "/portfolio/static/media/pre.4410c5baaa673cc131da.svg",
     "main.77c6a436.css.map": "/portfolio/static/css/main.77c6a436.css.map",
-    "main.6cd8a424.js.map": "/portfolio/static/js/main.6cd8a424.js.map",
+    "main.864d5ada.js.map": "/portfolio/static/js/main.864d5ada.js.map",
     "787.1ed0c42c.chunk.js.map": "/portfolio/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.77c6a436.css",
-    "static/js/main.6cd8a424.js"
+    "static/js/main.864d5ada.js"
   ]
 }
