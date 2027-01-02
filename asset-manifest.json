@@ -1,12 +1,12 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.77c6a436.css",
-    "main.js": "/portfolio/static/js/main.65c53a07.js",
+    "main.js": "/portfolio/static/js/main.ac9e2fab.js",
     "static/js/787.1ed0c42c.chunk.js": "/portfolio/static/js/787.1ed0c42c.chunk.js",
     "static/media/magic_autos.png": "/portfolio/static/media/magic_autos.dd13db7c11055aea58db.png",
     "static/media/tech_ynov.jpg": "/portfolio/static/media/tech_ynov.7236d6e6abbdf32f674b.jpg",
-    "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.194f4b9c8a8c144cd7f8.pdf",
-    "static/media/CV_Louey_Barbirou_EN.pdf": "/portfolio/static/media/CV_Louey_Barbirou_EN.d0f2d9241470aafaaa8c.pdf",
+    "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.b89a49dd622fcf7d4122.pdf",
+    "static/media/CV_Louey_Barbirou_EN.pdf": "/portfolio/static/media/CV_Louey_Barbirou_EN.472c52aad1ddd90e1c87.pdf",
     "static/media/profile.jpg": "/portfolio/static/media/profile.9791a15f34d62a89efc8.jpg",
     "static/media/ytech_docbase.jpg": "/portfolio/static/media/ytech_docbase.b712ace6498aa2f22ff2.jpg",
     "static/media/swarm_prediction.png": "/portfolio/static/media/swarm_prediction.22f3fe15f9cd0c92b741.png",
@@ -27,10 +27,13 @@
     "static/media/02_commandes.jpg": "/portfolio/static/media/02_commandes.4d4f45ecb93cfd9b72e1.jpg",
     "static/media/02_vague_de_froid.jpg": "/portfolio/static/media/02_vague_de_froid.72a0eb07bff5aad8766a.jpg",
     "static/media/souk_bvmt.png": "/portfolio/static/media/souk_bvmt.ba3783f9ad95fb9fca29.png",
+    "static/media/classement.jpg": "/portfolio/static/media/classement.e455a5219940c43cac5a.jpg",
     "static/media/videoinsight.jpg": "/portfolio/static/media/videoinsight.6b187ab4bc5ee4b6929b.jpg",
     "static/media/pool_3d.jpg": "/portfolio/static/media/pool_3d.672686e4f0e56aae0b6e.jpg",
     "static/media/05_fiabilite.jpg": "/portfolio/static/media/05_fiabilite.9f97888edaf141f0967f.jpg",
+    "static/media/evolution.jpg": "/portfolio/static/media/evolution.803d46cf1c1b6f932f0b.jpg",
     "static/media/frost_days.jpg": "/portfolio/static/media/frost_days.bd788f09e73c408dde53.jpg",
+    "static/media/accueil.jpg": "/portfolio/static/media/accueil.3d4d492eba388aaa32ce.jpg",
     "static/media/tiktok_studio.jpg": "/portfolio/static/media/tiktok_studio.2cc5dca8869d4cffc9fa.jpg",
     "static/media/olist.jpg": "/portfolio/static/media/olist.9d286f38c3188a177a8a.jpg",
     "static/media/canetterie.jpg": "/portfolio/static/media/canetterie.afc9d0b4c2aec537523f.jpg",
@@ -55,11 +58,11 @@
     "index.html": "/portfolio/index.html",
     "static/media/pre.svg": "/portfolio/static/media/pre.4410c5baaa673cc131da.svg",
     "main.77c6a436.css.map": "/portfolio/static/css/main.77c6a436.css.map",
-    "main.65c53a07.js.map": "/portfolio/static/js/main.65c53a07.js.map",
+    "main.ac9e2fab.js.map": "/portfolio/static/js/main.ac9e2fab.js.map",
     "787.1ed0c42c.chunk.js.map": "/portfolio/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.77c6a436.css",
-    "static/js/main.65c53a07.js"
+    "static/js/main.ac9e2fab.js"
   ]
 }
