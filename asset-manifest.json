@@ -1,12 +1,12 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.29f9e9e5.css",
-    "main.js": "/portfolio/static/js/main.a479a767.js",
+    "main.css": "/portfolio/static/css/main.77c6a436.css",
+    "main.js": "/portfolio/static/js/main.1bf0297f.js",
     "static/js/787.1ed0c42c.chunk.js": "/portfolio/static/js/787.1ed0c42c.chunk.js",
     "static/media/magic_autos.png": "/portfolio/static/media/magic_autos.dd13db7c11055aea58db.png",
     "static/media/tech_ynov.jpg": "/portfolio/static/media/tech_ynov.7236d6e6abbdf32f674b.jpg",
-    "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.74e814b06f4e9cdf5812.pdf",
-    "static/media/CV_Louey_Barbirou_EN.pdf": "/portfolio/static/media/CV_Louey_Barbirou_EN.b02663d9bc1b2c18e08d.pdf",
+    "static/media/CV_Louey_Barbirou.pdf": "/portfolio/static/media/CV_Louey_Barbirou.d59b7ef4de9808205bc1.pdf",
+    "static/media/CV_Louey_Barbirou_EN.pdf": "/portfolio/static/media/CV_Louey_Barbirou_EN.f0e07e51b79fff94b78c.pdf",
     "static/media/profile.jpg": "/portfolio/static/media/profile.9791a15f34d62a89efc8.jpg",
     "static/media/ytech_docbase.jpg": "/portfolio/static/media/ytech_docbase.b712ace6498aa2f22ff2.jpg",
     "static/media/swarm_prediction.png": "/portfolio/static/media/swarm_prediction.22f3fe15f9cd0c92b741.png",
@@ -52,12 +52,12 @@
     "static/media/insight_hub.png": "/portfolio/static/media/insight_hub.46e8c3be6821451f701b.png",
     "index.html": "/portfolio/index.html",
     "static/media/pre.svg": "/portfolio/static/media/pre.4410c5baaa673cc131da.svg",
-    "main.29f9e9e5.css.map": "/portfolio/static/css/main.29f9e9e5.css.map",
-    "main.a479a767.js.map": "/portfolio/static/js/main.a479a767.js.map",
+    "main.77c6a436.css.map": "/portfolio/static/css/main.77c6a436.css.map",
+    "main.1bf0297f.js.map": "/portfolio/static/js/main.1bf0297f.js.map",
     "787.1ed0c42c.chunk.js.map": "/portfolio/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.29f9e9e5.css",
-    "static/js/main.a479a767.js"
+    "static/css/main.77c6a436.css",
+    "static/js/main.1bf0297f.js"
   ]
 }
